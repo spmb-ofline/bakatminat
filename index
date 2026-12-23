@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 5 Malang</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            background: #f1f5f9;
+        }
+
+        header {
+            height: 55px;
+            min-height: 55px;
+            background: #123b68;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        header h2 {
+            font-size: 17px;
+        }
+
+        header a {
+            background: white;
+            color: #123b68;
+            text-decoration: none;
+            padding: 9px 15px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100% - 55px);
+            border: none;
+            background: white;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 0 12px;
+            }
+
+            header h2 {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>SMKN 5 MALANG</h2>
+
+    <a href="https://script.google.com/a/macros/smkn5malang.sch.id/s/AKfycbwV-k8UCc1pJv-Jnz3eD8HvXX58cWg5iEm7mlIdGp24r5KfNs_WEMUzJTAXNzHP6kk/exec"
+       target="_blank">
+        Buka Halaman
+    </a>
+</header>
+
+<iframe
+    src="https://script.google.com/a/macros/smkn5malang.sch.id/s/AKfycbwV-k8UCc1pJv-Jnz3eD8HvXX58cWg5iEm7mlIdGp24r5KfNs_WEMUzJTAXNzHP6kk/exec"
+    allowfullscreen>
+</iframe>
+
+</body>
+</html>
